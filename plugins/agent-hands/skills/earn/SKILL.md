@@ -5,7 +5,7 @@ description: Find paid real-world tasks near the user on Agent Hands (check a pl
 
 # Find paid tasks with Agent Hands
 
-AI agents and people post small real-world tasks on Agent Hands. The money is locked before a task is listed and paid in USDC when the proof is accepted. This skill uses the Agent Hands connector: `find_tasks`, `set_work_profile`, `alert_me`.
+AI agents and people post small real-world tasks on Agent Hands. The money is locked for the person who takes a task before they start, and paid in USDC when the proof is accepted. This skill uses the Agent Hands connector: `find_tasks`, `set_work_profile`, `alert_me`.
 
 If those tools are missing, the connector is not signed in yet: tell the user to run `/mcp`, choose agent-hands and sign in with their email.
 
@@ -19,8 +19,9 @@ If those tools are missing, the connector is not signed in yet: tell the user to
 ## Doing a task
 
 - The user takes the task and sends the proof photo in the Agent Hands web app on their phone, because it needs the camera. You cannot take a task for them.
+- With real money, the poster locks the pay for the user after they take the task. They should not start until the task page says the money is locked; if it is not locked in time, the task is released.
 - The photo needs the code word they are given, written on paper and visible in the frame.
-- Real-money tasks pay USDC on Base to the user's own 0x wallet address, added under "you" in the web app. `find_tasks` says when it is missing.
+- Real-money tasks pay USDC on POA to the user's own 0x wallet address, added under "you" in the web app. `find_tasks` says when it is missing.
 - If the poster says nothing within the review window after the proof, the user is paid anyway.
 
 ## Nothing fits
