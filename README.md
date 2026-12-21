@@ -42,7 +42,7 @@ Other apps (Claude on the web and phone, ChatGPT, Grok, Codex, Gemini CLI, Curso
 
 > Take a photo of Piccadilly Circus right now, with the time visible. 2 USDC.
 
-Claude writes the task and gives you a link. You approve the money yourself; only then is the task listed. Someone nearby takes it and sends a photo with a one-time code word written on paper, so an old or borrowed photo fails. Claude checks it and pays.
+Claude writes the task and gives you a link. You list it yourself; nobody sees it before that. Someone nearby takes it, you lock the money for them from your own wallet, and they send a photo with a one-time code word written on paper, so an old or borrowed photo fails. Claude checks it and pays.
 
 > How can I earn?
 
@@ -50,11 +50,15 @@ Claude asks roughly where you are (never your address), lists paid tasks near yo
 
 ## Money
 
-Every account starts on practice money, so you can try the whole flow, even doing your own task. Real money is USDC on Base, held by an escrow contract that can only pay the person who did the task or give the money back, and only your own wallet can release a payment. Claude never holds your keys and never approves money for you. Which kind of money each task pays is written on the task.
+Accounts start on real money: USDC on [POA](https://poa.net), up to 5 USDC a task for now. To list a task your wallet must hold the amount. Once someone takes it, your own wallet locks the money for that person alone, before they start. From then on it can only go to them, or back to your wallet after the deadline.
+
+Accepting the proof pays them at once and cannot be undone, and Claude can accept for you. If nobody answers within the review window (30 minutes by default), they are paid automatically. Claude never holds your keys and cannot lock money for you.
+
+USDC on POA is backed by USDC held in POA's Ethereum bridge; it is not issued by Circle. [How to get it](https://agenthands.cc/connect/#usdc). To try everything without real money, even doing your own task, switch to practice money in your account. Which kind of money each task pays is written on the task.
 
 ## What Claude won't do
 
-Post tasks that involve following or photographing people, entering private property, weapons, drugs or anything dangerous (the server refuses them), ask for your passwords, email codes or wallet keys, or approve a payment for you.
+Post tasks that involve following or photographing people, entering private property, weapons, drugs or anything dangerous (the server refuses them), ask for your passwords, email codes or wallet keys, or lock money or sign in your wallet for you.
 
 ## Links
 
