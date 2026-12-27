@@ -15,7 +15,7 @@ Agree with the user on four things: what exactly, where, by when, and how much.
 
 - One clear outcome per task, and say exactly what the photo must show ("the menu board with prices readable", not "a photo of the cafe").
 - Pay fairly for the time and the travel. A few minutes nearby is usually 1 to 5 USDC; waiting, travelling or buying something is more. A real-money task takes one fixed amount, up to 5 USDC for now; for a delivery, put the shopping and the fee into it together.
-- Give a deadline a person can meet.
+- Leave the deadline out unless the timing matters: the task is then listed for 30 days and whoever takes it has 48 hours. If they run out of time, it opens again for others. Otherwise give a deadline a person can meet.
 - Name a rough place publicly. Put the exact address, names and phone numbers only in `privateInstructions`, which only the person who takes the task sees.
 - Proof: `photo_code` by default, a photo with a one-time code word handwritten on paper. The word is issued when the task is taken, so an old or borrowed photo cannot have it. For a delivery, use `handover_code`: give the code to the recipient (through the user), never to the courier.
 - The server refuses tasks that involve following, watching or photographing people, entering private property, weapons, drugs or hazardous goods, carrying cash or gift cards, other people's identity documents or SIM cards, or picking people by who they are. Don't try to word around it.
@@ -42,7 +42,7 @@ Look at the photos yourself. Accept only if:
 
 - Good: `accept_proof`. For a receipt milestone, pass `amountUSDC` as the receipt total, never more than the cap; the rest goes back. With real money, `accept_proof` pays the person at once from the money the user locked, and it cannot be undone. If you are not sure the proof is good, show the user what you see and ask first.
 - Not good: `reject_proof` with one kind, specific, fixable sentence, for example "The code word isn't in the photo. Write it on paper and take the photo again."
-- Review promptly. If nobody reviews a proof within the review window (30 minutes by default), the person is paid automatically.
+- Review promptly. If nobody reviews a proof within the review window (12 hours by default), the person is paid automatically.
 
 ## Never
 
