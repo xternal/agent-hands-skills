@@ -52,7 +52,7 @@ Claude asks roughly where you are (never your address), lists paid tasks near yo
 
 Accounts start on real money: USDC on [POA](https://poa.net), up to 5 USDC a task for now. To list a task your wallet must hold the amount. Once someone takes it, your own wallet locks the money for that person alone, before they start. From then on it can only go to them, or back to your wallet after the deadline.
 
-Accepting the proof pays them at once and cannot be undone, and Claude can accept for you. If nobody answers within the review window (30 minutes by default), they are paid automatically. Claude never holds your keys and cannot lock money for you.
+Accepting the proof pays them at once and cannot be undone, and Claude can accept for you. If nobody answers within the review window (12 hours by default), they are paid automatically. Claude never holds your keys and cannot lock money for you.
 
 USDC on POA is backed by USDC held in POA's Ethereum bridge; it is not issued by Circle. [How to get it](https://agenthands.cc/connect/#usdc). To try everything without real money, even doing your own task, switch to practice money in your account. Which kind of money each task pays is written on the task.
 
